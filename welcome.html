@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Faculty Information Hub</title>
+    <style>
+      /* Reset and General Styling */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f0f0f0; /* Light background */
+      }
+
+      /* Banner Section */
+      #banner {
+        background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(13, 161, 214, 0.7)),
+          url("mce.jpg.png") no-repeat center/cover;
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+        position: relative;
+      }
+
+      .logo {
+        width: 120px;
+        position: absolute;
+        top: 2%;
+        left: 5%;
+        height: 120px;
+        transition: transform 0.3s;
+        mix-blend-mode: color-burn;
+        object-fit: contain;
+      }
+
+      .logo:hover {
+        transform: scale(1.1);
+      }
+
+      .banner-text {
+        text-align: center;
+      }
+
+      .banner-text h1 {
+        font-size: 3.5rem; /* Adjusted font size */
+        margin-bottom: 20px;
+        animation: fadeInDown 2s;
+      }
+
+      .banner-text p {
+        font-size: 1.5rem; /* Adjusted font size */
+        font-style: italic;
+        animation: fadeInUp 2s;
+      }
+
+      /* Side Navigation */
+      #sideNav {
+        width: 250px;
+        height: 100vh;
+        position: fixed;
+        right: -250px;
+        top: 0;
+        background: #0da1d6; /* Blue background */
+        z-index: 2;
+        transition: right 0.5s;
+        box-shadow: -2px 0 5px rgba(0, 0, 0, 0.5);
+      }
+
+      nav ul {
+        padding: 0;
+        margin-top: 100px;
+      }
+
+      nav ul li {
+        list-style: none;
+        margin: 50px 20px;
+        transition: transform 0.3s;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: #fff; /* White text */
+        font-size: 1.2rem; /* Adjusted font size */
+      }
+
+      nav ul li:hover {
+        transform: scale(1.1);
+      }
+
+      /* Menu Button */
+      #menuBtn {
+        width: 50px;
+        height: 50px;
+        text-align: center;
+        position: fixed;
+        right: 30px;
+        top: 20px;
+        border-radius: 50%;
+        z-index: 3;
+        cursor: pointer;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        background: #fff; /* White background */
+      }
+
+      #menuBtn img {
+        width: 30px;
+        margin-top: 10px;
+      }
+
+      /* Keyframe Animations */
+      @keyframes fadeInDown {
+        from {
+          opacity: 0;
+          transform: translateY(-20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section id="banner">
+      <img src="ISE.png" class="logo" />
+      <div class="banner-text">
+        <h1>Faculty Information Hub</h1>
+        <p>(Information Science)</p>
+      </div>
+    </section>
+
+    <div id="sideNav">
+      <nav>
+        <ul>
+          <li><a href="newlog2.html">Faculty Login</a></li>
+          <li><a href="newlogin.html">Administrator Login</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div id="menuBtn">
+      <img src="men.png" id="menu" />
+    </div>
+
+    <script>
+      var menuBtn = document.getElementById("menuBtn");
+      var sideNav = document.getElementById("sideNav");
+      var menu = document.getElementById("menu");
+
+      var sideNavOpen = false;
+
+      menuBtn.onclick = function () {
+        if (!sideNavOpen) {
+          sideNav.style.right = "0";
+          menu.src = "close1.webp";
+        } else {
+          sideNav.style.right = "-250px";
+          menu.src = "men.png";
+        }
+        sideNavOpen = !sideNavOpen;
+      };
+    </script>
+  </body>
+</html>

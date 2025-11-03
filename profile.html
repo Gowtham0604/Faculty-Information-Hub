@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Display</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: url("back.jpg.webp") no-repeat center center fixed;
+        background-size: cover;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      .department {
+        font-family: "Arial", sans-serif;
+        font-size: 24px;
+        font-weight: bold;
+        color: #2c3e50;
+        text-align: center;
+        background-color: #ecf0f1;
+        padding: 20px;
+        border: 2px solid #2c3e50;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        margin: 20px auto;
+        max-width: 80%;
+      }
+      .profiles {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+      }
+      .profile {
+        background-color: #fff;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        padding: 20px;
+        margin: 10px;
+        text-align: center;
+        width: calc(25% - 40px);
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        cursor: pointer;
+        transition: transform 0.3s, box-shadow 0.3s;
+        position: relative;
+        z-index: 1;
+      }
+      .profile:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+      }
+      .profile img {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto 10px;
+        transition: transform 0.3s;
+      }
+      .profile img:hover {
+        transform: scale(1.1);
+      }
+      .profile .name {
+        font-size: 1.2em;
+        margin: 10px 0 5px;
+      }
+      .profile .designation {
+        color: #777;
+      }
+      .blur {
+        filter: blur(5px);
+        transition: filter 0.3s;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="department">
+        Department of Information Science and Engineering
+      </div>
+      <div class="profiles">
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="a.jpg.png" alt="Profile Picture" />
+          <div class="name">DR.ANANDA BABU J</div>
+          <div class="designation">Professor and HOD</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="n.jpg.png" alt="Profile Picture" />
+          <div class="name">Dr.NANDITHA B.R</div>
+          <div class="designation">Associate Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="v.jpg.png" alt="Profile Picture" />
+          <div class="name">DR.VINUTHA M.R</div>
+          <div class="designation">Associate Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="d.jpg.png" alt="Profile Picture" />
+          <div class="name">DR.SHRUTHI D.V</div>
+          <div class="designation">Assistant Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="Mad.jpg" alt="Profile Picture" />
+          <div class="name">DR.P.MADHU</div>
+          <div class="designation">Associate Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="sud.jpg" alt="Profile Picture" />
+          <div class="name">MR. SUDARSHAN G K</div>
+          <div class="designation">Assistant Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="Nit.jpg" alt="Profile Picture" />
+          <div class="name">MR.NITHIN K</div>
+          <div class="designation">Assistant Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="Pri.jpg" alt="Profile Picture" />
+          <div class="name">MS PRIYANKA H.L</div>
+          <div class="designation">Assistant Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="Sin.jpg" alt="Profile Picture" />
+          <div class="name">MS. SINDHU K S</div>
+          <div class="designation">Assistant Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="Shr.jpg" alt="Profile Picture" />
+          <div class="name">MRS.SHRUTHI B S</div>
+          <div class="designation">Assistant Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="Kri.jpg" alt="Profile Picture" />
+          <div class="name">MR.KRISHNA SWAROOP A</div>
+          <div class="designation">Assistant Professor</div>
+        </div>
+        <div
+          class="profile"
+          onclick="navigateTo('a.html')"
+          onmouseover="blurProfiles(this)"
+          onmouseout="unblurProfiles()"
+        >
+          <img src="tas.jpg" alt="Profile Picture" />
+          <div class="name">MS. TASMIYA ANJUM H N</div>
+          <div class="designation">Assistant Professor</div>
+        </div>
+      </div>
+    </div>
+    <script>
+      function navigateTo(url) {
+        window.location.href = url;
+      }
+
+      function blurProfiles(currentProfile) {
+        const profiles = document.querySelectorAll(".profile");
+        profiles.forEach((profile) => {
+          if (profile !== currentProfile) {
+            profile.classList.add("blur");
+          }
+        });
+      }
+
+      function unblurProfiles() {
+        const profiles = document.querySelectorAll(".profile");
+        profiles.forEach((profile) => {
+          profile.classList.remove("blur");
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: url("back.jpg.webp") no-repeat center center fixed; /* Replace with your background image path */
+        background-size: cover;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: #333;
+        position: relative;
+      }
+      .content-wrapper {
+        position: relative;
+        z-index: 2;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .login-container {
+        width: 250px;
+        height: 300px;
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.8) 50%,
+          rgba(0, 0, 0, 0.8) 50%
+        );
+        position: absolute;
+        border-radius: 10px;
+        padding: 25px;
+        text-align: center;
+      }
+      .login-container h2 {
+        width: 222px;
+        font-family: sans-serif;
+        text-align: center;
+        color: rgb(239, 232, 232);
+        font-size: 30px;
+        margin: 2px;
+        padding: 8px;
+      }
+      .login-container input {
+        width: 220px;
+        padding: 10px;
+        font-family: sans-serif;
+        text-align: center;
+        margin-bottom: 5px;
+        border: 1px solid #ccc;
+        border-radius: 10px;
+        margin-top: 30px;
+      }
+      .login-container button {
+        width: 240px;
+        height: 40px;
+        background: rgb(26, 74, 231);
+        border: none;
+        font-size: 18px;
+        padding: 10px;
+        border-radius: 10px;
+        cursor: pointer;
+        color: #fff;
+        transition: 0.4s ease;
+        margin-top: 20px;
+      }
+
+      .login-container button:hover {
+        background: #fff;
+        color: rgb(26, 74, 231);
+      }
+      .error,
+      .success {
+        margin-top: 10px;
+      }
+      .error {
+        color: red;
+      }
+      .success {
+        color: green;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="content-wrapper">
+      <div class="login-container">
+        <h2>Login</h2>
+        <input type="text" id="userId" placeholder="User ID" required />
+        <input type="password" id="password" placeholder="Password" required />
+        <button type="button" onclick="login()">Login</button>
+        <div class="error" id="error"></div>
+        <div class="success" id="success"></div>
+      </div>
+    </div>
+
+    <script>
+      function login() {
+        const userId = document.getElementById("userId").value;
+        const password = document.getElementById("password").value;
+        const error = document.getElementById("error");
+        const success = document.getElementById("success");
+
+        // Clear previous messages
+        error.textContent = "";
+        success.textContent = "";
+
+        // Define credentials
+        const credentials = {
+          Admin: "13",
+        };
+
+        // Define redirect pages
+        const redirectPages = {
+          Admin: "profile2.html",
+        };
+
+        if (!userId && !password) {
+          error.textContent = "Both User ID and Password are required";
+        } else if (!userId) {
+          error.textContent = "User ID is required";
+        } else if (!password) {
+          error.textContent = "Password is required";
+        } else if (!(userId in credentials)) {
+          error.textContent = "User ID is incorrect";
+        } else if (credentials[userId] !== password) {
+          error.textContent = "Password is incorrect";
+        } else {
+          success.textContent = "Login successful!";
+          setTimeout(() => {
+            window.location.href = redirectPages[userId];
+          }, 1500); // Redirect after 1.5 seconds
+        }
+      }
+    </script>
+  </body>
+</html>
