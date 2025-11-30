@@ -1,198 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Resume Web Page</title>
-    <style>
-      body,
-      html {
-        margin: 0;
-        padding: 0;
-        height: 100%;
-        font-family: Arial, sans-serif;
-      }
 
-      .container {
-        display: flex;
-        justify-content: center;
-        align-items: flex-start;
-        height: 100%;
-      }
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dr. Vinutha M R - Profile</title>
+  <link rel="stylesheet" href="detail.css">
+  <link rel="stylesheet" href="chatbot.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
 
-      .left-side {
-        width: 50%;
-        height: auto;
-        overflow: hidden;
-        background-color: #f0f0f0;
-        position: relative;
-      }
+<body>
+  <div class="container">
+    <div class="left-side">
+      <iframe src="vin.pdf" id="pdf-iframe"></iframe>
+    </div>
+    <div class="right-side">
+      <img src="v.jpg.png" alt="Dr. Vinutha M R" class="profile-pic">
+      <h1>Dr. VINUTHA M.R</h1>
+      <h2>Associate Professor</h2>
 
-      iframe {
-        width: 100%;
-        border: none;
-        height: 100vh;
-      }
-
-      .arrow {
-        position: absolute;
-        top: 50%;
-        transform: translateY(-50%);
-        font-size: 2em;
-        background: rgba(255, 255, 255, 0.7);
-        border: none;
-        cursor: pointer;
-        z-index: 999;
-      }
-
-      .left-arrow {
-        left: 10px;
-      }
-
-      .right-arrow {
-        right: 10px;
-      }
-
-      .right-side {
-        width: 50%;
-        height: 100%;
-        background-color: #fff;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: flex-start;
-        padding: 20px;
-        box-shadow: -2px 0 5px rgba(0, 0, 0, 0.1);
-      }
-
-      .profile-pic {
-        width: 150px;
-        height: 150px;
-        border-radius: 50%;
-        object-fit: cover;
-        margin-bottom: 20px;
-      }
-
-      h1,
-      h2 {
-        margin: 0;
-        text-align: center;
-      }
-
-      h1 {
-        font-size: 24px;
-        margin-bottom: 10px;
-      }
-
-      h2 {
-        font-size: 18px;
-        color: #666;
-        margin-bottom: 20px;
-      }
-
-      .section {
-        width: 100%;
-        text-align: center;
-        margin-top: 20px;
-      }
-
-      .section-title {
-        font-size: 20px;
-        font-weight: bold;
-        color: #007bff;
-        margin-bottom: 10px;
-        cursor: pointer;
-        text-decoration: none;
-        display: inline-block;
-        padding: 10px 20px;
-        border-radius: 25px;
-        transition: background-color 0.3s, color 0.3s, box-shadow 0.3s;
-      }
-
-      .section-title:hover {
-        background-color: #0056b3;
-        color: #fff;
-        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-      }
-    </style>
-  </head>
-  <body>
-    <div class="container">
-      <div class="left-side">
-        <button class="arrow left-arrow" onclick="showPrevPage()">
-          &#10094;
-        </button>
-        <iframe src="vin.pdf" id="pdf-iframe"></iframe>
-        <button class="arrow right-arrow" onclick="showNextPage()">
-          &#10095;
-        </button>
+      <div class="section">
+        <a href="https://1drv.ms/w/c/e72c6f14d8a74891/Accvc8Fw9hFOjacsWY-N9pI?e=vTQ4DT" target="_blank"
+          class="section-title">Awards</a>
       </div>
-      <div class="right-side">
-        <img src="v.jpg.png" alt="Profile Picture" class="profile-pic" />
-        <h1>Dr.Vinutha M R</h1>
-        <h2><b>Associate Professor</b></h2>
 
-        <div class="section">
-          <div
-            class="section-title"
-            onclick="openFile('https://1drv.ms/w/c/e72c6f14d8a74891/Accvc8Fw9hFOjacsWY-N9pI?e=vTQ4DT')"
-          >
-            Awards
-          </div>
-        </div>
+      <div class="section">
+        <a href="https://1drv.ms/w/c/e72c6f14d8a74891/Accvc8Fw9hFOjacsWY-N9pI?e=vTQ4DT" target="_blank"
+          class="section-title">Publications</a>
+      </div>
 
-        <div class="section">
-          <div
-            class="section-title"
-            onclick="openFile('https://1drv.ms/w/c/e72c6f14d8a74891/Accvc8Fw9hFOjacsWY-N9pI?e=vTQ4DT')"
-          >
-            Publications
-          </div>
-        </div>
+      <div class="section">
+        <a href="https://1drv.ms/w/c/e72c6f14d8a74891/Accvc8Fw9hFOjacsWY-N9pI?e=vTQ4DT" target="_blank"
+          class="section-title">Workshops Attended</a>
+      </div>
 
-        <div class="section">
-          <div
-            class="section-title"
-            onclick="openFile('https://1drv.ms/w/c/e72c6f14d8a74891/Accvc8Fw9hFOjacsWY-N9pI?e=vTQ4DT')"
-          >
-            Workshops Attended
-          </div>
-        </div>
-
-        <div class="section">
-          <div
-            class="section-title"
-            onclick="openFile('https://1drv.ms/w/c/e72c6f14d8a74891/Accvc8Fw9hFOjacsWY-N9pI?e=vTQ4DT')"
-          >
-            Patents
-          </div>
-        </div>
+      <div class="section">
+        <a href="https://1drv.ms/w/c/e72c6f14d8a74891/Accvc8Fw9hFOjacsWY-N9pI?e=vTQ4DT" target="_blank"
+          class="section-title">Patents</a>
       </div>
     </div>
+  </div>
+  <script src="facultyData.js"></script>
+  <script src="chatbot.js"></script>
+</body>
 
-    <script>
-      const iframe = document.getElementById("pdf-iframe");
-      let currentPage = 1;
-
-      function showPrevPage() {
-        if (currentPage > 1) {
-          currentPage--;
-          updateIframeSrc();
-        }
-      }
-
-      function showNextPage() {
-        currentPage++;
-        updateIframeSrc();
-      }
-
-      function updateIframeSrc() {
-        iframe.src = `abj.pdf#page=${currentPage}`;
-      }
-
-      function openFile(fileName) {
-        window.location.href = fileName;
-      }
-    </script>
-  </body>
 </html>
